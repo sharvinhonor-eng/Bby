@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shrikha ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Happy Valentine's Day, Shrikha ❤️</h1>
+
+    <p>
+        Shrikha,  
+        Every memory with you is something I never want to forget.  
+        From our random conversations, small fights, late replies,  
+        to the moments when you smile and everything feels okay again.  
+        <br><br>
+        You make my days brighter without even trying.  
+        Even when we argue, I still choose you.  
+        Not because you're perfect —  
+        but because you're mine, and that’s enough for me.
+    </p>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff4e8a, #ff9ecf);
+    overflow-x: hidden;
+    text-align: center;
+    color: white;
+}
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    margin-top: 50px;
+    font-size: 2.3em;
+}
+
+p {
+    font-size: 1.1em;
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+.slideshow {
+    margin: 30px auto;
+    max-width: 300px;
+}
+
+.slideshow img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    color: #ff4e8a;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #ffe6f0;
+}
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 20 + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}
+setInterval(createHeart, 300);
+
+// Slideshow
+const images = ["photo1.jpg", "photo2.jpg", "photo3.jpg"];
+let i = 0;
+
+setInterval(function() {
+    i++;
+    if (i >= images.length) i = 0;
+    document.getElementById("slide").src = images[i];
+}, 3000);
+
+// Proposal button
+function proposal() {
+    alert("No matter what happens, I will always choose you. I love you, Shrikha ❤️");
+}
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 20 + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}
+setInterval(createHeart, 300);
+
+// Slideshow
+const images = ["photo1.jpg", "photo2.jpg", "photo3.jpg"];
+let i = 0;
+
+setInterval(function() {
+    i++;
+    if (i >= images.length) i = 0;
+    document.getElementById("slide").src = images[i];
+}, 3000);
+
+// Proposal button
+function proposal() {
+    alert("No matter what happens, I will always choose you. I love you, Shrikha ❤️");
+}
+
+    <div class="slideshow">
+        <img id="slide" src="photo1.jpg">
+    </div>
+
+    <button onclick="proposal()">Stay With Me Forever? 💍</button>
+</div>
+
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
